@@ -1,0 +1,6 @@
+{
+  "name": "ApexRoom",
+  "description": "Online multiplayer top-down racing game with room codes, arrow-key driving, nitro drifting, and real-time WebSocket sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
